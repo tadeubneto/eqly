@@ -29,7 +29,7 @@ import BaseCard from '@/components/ui/BaseCard.vue'
 
 <style scoped>
 .layout {
-  min-height: 100vh;
+  max-height: 100vh;
 }
 
 .layout-body {
@@ -37,6 +37,7 @@ import BaseCard from '@/components/ui/BaseCard.vue'
   grid-template-columns: 250px 1fr 250px;
   gap: 1rem;
   padding: 1rem;
+  border: solid 1px green;
 }
 
 .content {
